@@ -4,6 +4,7 @@
 [![Generic badge](https://img.shields.io/badge/Dart-2.15.1-blue)](https://dart.dev/guides)
 [![Generic badge](https://img.shields.io/badge/Platform-iOS,Android,Web,MacOs-purple)](https://dart.dev/guides)
 [![pipeline status](https://gitlab.cs.ui.ac.id/ppl-fasilkom-ui/2022/Kelas-B/bismillah-a/trique-mobile/badges/main/pipeline.svg)](https://gitlab.cs.ui.ac.id/ppl-fasilkom-ui/2022/Kelas-B/bismillah-a/trique-mobile/-/commits/main)
+[![coverage report](https://gitlab.cs.ui.ac.id/ppl-fasilkom-ui/2022/Kelas-B/bismillah-a/trique-mobile/badges/main/coverage.svg)](https://gitlab.cs.ui.ac.id/ppl-fasilkom-ui/2022/Kelas-B/bismillah-a/trique-mobile/-/commits/main)
 [![Generic badge](https://img.shields.io/badge/development-v0.0.1-brightgreen)](https://gitlab.cs.ui.ac.id/ppl-fasilkom-ui/2022/Kelas-B/bismillah-a/trique-mobile)
 [![Generic badge](https://img.shields.io/badge/style-very_good_analysis-B22C89.svg)](https://pub.dev/packages/very_good_analysis)
 

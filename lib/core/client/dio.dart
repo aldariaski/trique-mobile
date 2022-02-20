@@ -1,9 +1,9 @@
 import 'dart:convert';
 
 import 'package:dio/dio.dart';
-import 'package:newspaper/services/app_logger.dart';
-import 'package:newspaper/services/shared_preferences_service.dart';
 import 'package:states_rebuilder/states_rebuilder.dart';
+import 'package:trique/services/app_logger.dart';
+import 'package:trique/services/shared_preferences_service.dart';
 
 /// Defaults Dio Options
 final options = Options(

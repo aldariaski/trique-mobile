@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:newspaper/core/theme/app_theme.dart';
-import 'package:newspaper/core/theme/app_theme_impl.dart';
+import 'package:trique/core/theme/app_theme.dart';
+import 'package:trique/core/theme/app_theme_impl.dart';
 
 class ThemeCubit extends Cubit<ThemeData> {
   /// {@macro brightness_cubit}

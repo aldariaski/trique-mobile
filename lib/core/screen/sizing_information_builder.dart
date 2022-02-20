@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:newspaper/core/screen/sizing_information.dart';
+import 'package:trique/core/screen/sizing_information.dart';
 
 typedef SizeBuilder = Widget Function(
   BuildContext context,

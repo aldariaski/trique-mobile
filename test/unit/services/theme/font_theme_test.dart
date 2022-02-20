@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:newspaper/core/theme/base_colors.dart';
-import 'package:newspaper/core/theme/font_theme.dart';
-import 'package:newspaper/services/shared_preferences_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:trique/core/theme/base_colors.dart';
+import 'package:trique/core/theme/font_theme.dart';
+import 'package:trique/services/shared_preferences_service.dart';
 
 void main() {
   final rubik10w400black1 = FontTheme.rubik10w400black1();

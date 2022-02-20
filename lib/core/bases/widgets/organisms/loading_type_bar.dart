@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:newspaper/core/bases/widgets/atoms/width_size.dart';
-import 'package:newspaper/core/theme/base_colors.dart';
-import 'package:newspaper/core/theme/font_theme.dart';
+import 'package:trique/core/bases/widgets/atoms/width_size.dart';
+import 'package:trique/core/theme/base_colors.dart';
+import 'package:trique/core/theme/font_theme.dart';
 
 class LoadingTypeBar extends StatelessWidget {
   const LoadingTypeBar({

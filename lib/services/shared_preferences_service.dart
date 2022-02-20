@@ -1,6 +1,6 @@
 import 'package:logger/logger.dart';
-import 'package:newspaper/core/constants/preferences_keys.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:trique/core/constants/preferences_keys.dart';
 
 class SharedPreferencesService {
   static SharedPreferences? _pref;

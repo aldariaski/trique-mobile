@@ -1,10 +1,10 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:newspaper/core/bases/widgets/organisms/base_app_bar.dart';
-import 'package:newspaper/core/theme/base_colors.dart';
-import 'package:newspaper/core/theme/font_theme.dart';
-import 'package:newspaper/services/launch_service.dart';
 import 'package:photo_view/photo_view.dart';
+import 'package:trique/core/bases/widgets/organisms/base_app_bar.dart';
+import 'package:trique/core/theme/base_colors.dart';
+import 'package:trique/core/theme/font_theme.dart';
+import 'package:trique/services/launch_service.dart';
 
 /// Custom image viewer
 ///

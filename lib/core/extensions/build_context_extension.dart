@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:newspaper/l10n/l10n.dart';
+import 'package:trique/l10n/l10n.dart';
 
 /// [BuildContext] objects are actually [Element] objects. The [BuildContext]
 /// interface is used to discourage direct manipulation of [Element] objects.

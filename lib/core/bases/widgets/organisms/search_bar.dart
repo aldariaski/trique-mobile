@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:newspaper/core/bases/decorators/input_decorator.dart';
-import 'package:newspaper/core/extensions/build_context_extension.dart';
-import 'package:newspaper/core/theme/font_theme.dart';
+import 'package:trique/core/bases/decorators/input_decorator.dart';
+import 'package:trique/core/extensions/build_context_extension.dart';
+import 'package:trique/core/theme/font_theme.dart';
 
 class SearchBar extends StatelessWidget {
   const SearchBar({

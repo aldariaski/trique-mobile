@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:newspaper/app.dart';
-import 'package:newspaper/core/theme/base_colors.dart';
-import 'package:newspaper/core/theme/font_theme.dart';
+import 'package:trique/app.dart';
+import 'package:trique/core/theme/base_colors.dart';
+import 'package:trique/core/theme/font_theme.dart';
 
 class BaseAppBar extends AppBar {
   BaseAppBar({
