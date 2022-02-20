@@ -1,0 +1,25 @@
+stages:
+  - analyze
+  - test
+
+anlyze:
+  stage: analyze
+  image:
+    name: cirrusci/flutter:2.8.1
+  script:
+    - flutter clean
+    - flutter pub get
+    - flutter analyze
+
+test:
+  stage: test
+  image:
+    name: cirrusci/flutter:2.8.1
+  artifacts:
+    paths:
+      - coverage
+  script:
+    - flutter clean
+    - flutter test --coverage
+    - lcov -r coverage/lcov.info '*/__test*__/*' -o coverage/lcov_cleaned.info
+    - genhtml coverage/lcov_cleaned.info --output=coverage
