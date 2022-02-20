@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:newspaper/services/app_logger.dart';
-import 'package:newspaper/services/shared_preferences_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:trique/services/app_logger.dart';
+import 'package:trique/services/shared_preferences_service.dart';
 
 void main() {
   setUpAll(() {

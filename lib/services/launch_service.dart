@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:logger/logger.dart';
-import 'package:newspaper/core/bases/widgets/molecules/messenger.dart';
+import 'package:trique/core/bases/widgets/molecules/messenger.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 // Please refer to https://pub.dev/packages/url_launcher

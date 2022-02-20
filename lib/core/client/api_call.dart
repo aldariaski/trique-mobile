@@ -3,8 +3,8 @@ import 'dart:io';
 
 import 'package:dio/dio.dart';
 import 'package:logger/logger.dart';
-import 'package:newspaper/core/errors/decider.dart';
-import 'package:newspaper/core/errors/failures.dart';
+import 'package:trique/core/errors/decider.dart';
+import 'package:trique/core/errors/failures.dart';
 
 /// Function for mapping api call into either success or failure.
 Future<Decide<Failure, T>> apiCall<T>(Future<T> t) async {

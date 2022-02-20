@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:newspaper/core/theme/base_colors.dart';
+import 'package:trique/core/theme/base_colors.dart';
 
 class FontTheme {
   /// Rubik

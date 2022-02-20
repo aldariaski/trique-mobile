@@ -1,9 +1,9 @@
 import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:newspaper/core/bases/blocs/theme/theme_cubit.dart';
-import 'package:newspaper/services/navigation.dart';
 import 'package:states_rebuilder/states_rebuilder.dart';
+import 'package:trique/core/bases/blocs/theme/theme_cubit.dart';
+import 'package:trique/services/navigation.dart';
 
 import 'core/bases/blocs/l10n/l10n_cubit.dart';
 import 'l10n/l10n.dart';

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:newspaper/core/theme/base_colors.dart';
+import 'package:trique/core/theme/base_colors.dart';
 
 import 'app_theme.dart';
 

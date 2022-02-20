@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:newspaper/core/extensions/build_context_extension.dart';
+import 'package:trique/core/extensions/build_context_extension.dart';
 
 /// A circle loading widget.
 class CircleLoading extends StatelessWidget {

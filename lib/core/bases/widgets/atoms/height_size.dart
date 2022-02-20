@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:newspaper/core/bases/widgets/atoms/sizer.dart';
+import 'package:trique/core/bases/widgets/atoms/sizer.dart';
 
 /// A Height Size Widget
 class HeightSize extends StatelessWidget implements Sizer {

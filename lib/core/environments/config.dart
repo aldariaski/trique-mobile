@@ -1,10 +1,10 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:newspaper/core/environments/endpoints.dart';
-import 'package:newspaper/core/environments/flavor.dart';
-import 'package:newspaper/services/local_notification_service.dart';
-import 'package:newspaper/services/shared_preferences_service.dart';
+import 'package:trique/core/environments/endpoints.dart';
+import 'package:trique/core/environments/flavor.dart';
+import 'package:trique/services/local_notification_service.dart';
+import 'package:trique/services/shared_preferences_service.dart';
 
 class Config {
   static Flavor? appFlavor;
