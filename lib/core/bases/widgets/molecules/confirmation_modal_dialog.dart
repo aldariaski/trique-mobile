@@ -2,12 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:trique/app.dart';
 import 'package:trique/core/bases/widgets/atoms/global_icon.dart';
 import 'package:trique/core/bases/widgets/atoms/height_size.dart';
-import 'package:trique/core/bases/widgets/atoms/primary_button.dart';
-import 'package:trique/core/bases/widgets/atoms/secondary_button.dart';
 import 'package:trique/core/bases/widgets/atoms/width_size.dart';
 import 'package:trique/core/bases/widgets/molecules/dialog_box.dart';
 import 'package:trique/core/theme/base_colors.dart';
 import 'package:trique/core/theme/font_theme.dart';
+
+import '../atoms/button.dart';
 
 enum ConfirmationModalDialogType {
   info,
@@ -42,16 +42,16 @@ class ConfirmationModalDialog extends DialogBox {
         return Row(
           children: [
             Expanded(
-              child: SecondaryButton(
+              child: Button(
                 text: noLabel,
                 onPressed: cancelAction ?? () => nav.pop(false),
                 activeColor: BaseColors.primary,
-                isBorder: true,
+                hasBorder: true,
               ),
             ),
             const WidthSize(10),
             Expanded(
-              child: PrimaryButton(
+              child: Button(
                 text: yesLabel,
                 isLoading: isLoading,
                 onPressed: confirmAction ??

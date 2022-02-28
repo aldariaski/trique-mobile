@@ -29,7 +29,7 @@ class SearchBar extends StatelessWidget {
         style: FontTheme.rubik14w400black1().copyWith(
           color: theme.cardColor,
         ),
-        decoration: TextInputDecorator.searchBar().copyWith(
+        decoration: TextInputDecorator.outlined().copyWith(
           fillColor: theme.inputDecorationTheme.fillColor,
           hintText: hintText,
           prefixIcon: Padding(

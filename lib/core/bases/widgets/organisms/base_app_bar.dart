@@ -17,8 +17,10 @@ class BaseAppBar extends AppBar {
     Widget? flexibleSpace,
     Color? leadingColor,
     Color? backgroundColor,
+    double? elevation,
   }) : super(
           key: key,
+          elevation: elevation,
           title: Text(
             title,
             style: titleStyle ??

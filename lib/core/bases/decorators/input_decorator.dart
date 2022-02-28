@@ -12,7 +12,7 @@ class TextInputDecorator {
     return _inputDecoration.copyWith();
   }
 
-  static InputDecoration searchBar() {
+  static InputDecoration outlined() {
     return InputDecoration(
       filled: true,
       border: OutlineInputBorder(
