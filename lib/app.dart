@@ -6,6 +6,7 @@ import 'package:trique/core/bases/blocs/theme/theme_cubit.dart';
 import 'package:trique/services/navigation.dart';
 
 import 'core/bases/blocs/l10n/l10n_cubit.dart';
+import 'features/authentication/presentation/pages/_pages.dart';
 import 'l10n/l10n.dart';
 
 final navState = Injector.getAsReactive<NavigationService>();
@@ -32,7 +33,7 @@ class App extends StatelessWidget {
             return BlocBuilder<ThemeCubit, ThemeData>(
               builder: (_, theme) {
                 return MaterialApp(
-                  title: 'Flutter newspaper',
+                  title: 'Trique',
                   locale: locale,
                   debugShowCheckedModeBanner: false,
                   navigatorKey: nav.navigatorKey,
@@ -42,9 +43,7 @@ class App extends StatelessWidget {
                   theme: theme,
                   initialRoute: '/home',
                   routes: {
-                    '/home': (context) => const Scaffold(
-                          body: Text('Initial page'),
-                        ),
+                    '/home': (context) => const LoginPage(),
                   },
                 );
               },

@@ -19,17 +19,19 @@ analyze:
     - flutter analyze
 
 SonarScanner Analysis:
-  image: addianto/sonar-scanner-cli:latest
-  stage: analyze
+  image:
+    name: sonarsource/sonar-scanner-cli:4.7
+    entrypoint: [""]
+  stage: test
   script:
     # Obtain the host and token from GitLab CI environment variables
     - sonar-scanner
+      -Dsonar.projectKey=$SONARQUBE_PROJECT_KEY
       -Dsonar.host.url=$SONARQUBE_HOST
       -Dsonar.login=$SONARQUBE_TOKEN
   only:
-    # Perform SonarScanner analysis only on `main` branch
     - merge_requests
-    - main
+    - master
 
 test:
   stage: test

@@ -79,24 +79,24 @@ android {
         }
 
         development {
-            storeFile file(keystoreProperties['storeFileDevelopment'])
-            storePassword keystoreProperties['storePasswordDevelopment']
-            keyAlias keystoreProperties['keyAliasDevelopment']
-            keyPassword keystoreProperties['keyPasswordDevelopment']
+//            storeFile file(keystoreProperties['storeFileDevelopment'])
+//            storePassword keystoreProperties['storePasswordDevelopment']
+//            keyAlias keystoreProperties['keyAliasDevelopment']
+//            keyPassword keystoreProperties['keyPasswordDevelopment']
         }
 
         staging {
-            storeFile file(keystoreProperties['storeFileStaging'])
-            storePassword keystoreProperties['storePasswordStaging']
-            keyAlias keystoreProperties['keyAliasStaging']
-            keyPassword keystoreProperties['keyPasswordStaging']
+//            storeFile file(keystoreProperties['storeFileStaging'])
+//            storePassword keystoreProperties['storePasswordStaging']
+//            keyAlias keystoreProperties['keyAliasStaging']
+//            keyPassword keystoreProperties['keyPasswordStaging']
         }
 
         release {
-            storeFile file(keystoreProperties['storeFile'])
-            storePassword keystoreProperties['storePassword']
-            keyAlias keystoreProperties['keyAlias']
-            keyPassword keystoreProperties['keyPassword']
+//            storeFile file(keystoreProperties['storeFile'])
+//            storePassword keystoreProperties['storePassword']
+//            keyAlias keystoreProperties['keyAlias']
+//            keyPassword keystoreProperties['keyPassword']
         }
     }
 

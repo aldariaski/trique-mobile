@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 abstract class Navigation {
   Future<T?> navigateTo<T>(Widget newPage, [String routeName]);
-  Future<T?>? pushRoute<T>(ModalRoute<T> route, [String routeName]);
   void pop<T>([T result]);
   void popUntil(String routeName);
   void updateHistory(String routeName);
@@ -38,12 +37,6 @@ class NavigationService implements Navigation {
         settings: RouteSettings(name: routeName),
       ),
     );
-  }
-
-  @override
-  Future<T?>? pushRoute<T>(Route<T> route, [String? routeName]) {
-    updateHistory(routeName);
-    return navigatorKey.currentState?.push<T>(route);
   }
 
   @override

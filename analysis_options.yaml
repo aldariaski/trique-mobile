@@ -1,3 +1,4 @@
+---
 include: package:very_good_analysis/analysis_options.2.4.0.yaml
 
 analyzer:
@@ -29,7 +30,6 @@ linter:
   # `// ignore_for_file: name_of_lint` syntax on the line or in the file
   # producing the lint.
   rules:
-    prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
     avoid_equals_and_hash_code_on_mutable_classes: false
     always_use_package_imports: false
     sort_constructors_first: false
@@ -49,13 +49,17 @@ linter:
     #
     # My default is to have this rule enabled.
     #
-    # Examples may want to print to the console, you might want to do so during development too. I keep the rule here
-    # to handily disable/enable as and when needed. This lint rule is a good way to find prints statements that you
-    # may have used during development in code that should not have them in production, so at least before
-    # committing the code in such projects, make sure to keep this rule enabled by commenting it out here.
+    # Examples may want to print to the console, you might want to do so during development too.
+    # I keep the rule here
+    # to handily disable/enable as and when needed. This lint rule is a good way to find prints
+    # statements that you
+    # may have used during development in code that should not have them in production,
+    # so at least before committing the code in such projects, make sure to keep this rule enabled
+    # by commenting it out here.
     #
     # RELEASE:       ENABLE   : By commenting it out. (My default).
-    # DEVELOPMENT:   DISABLE  : With false value, if the warnings bother you during dev or making a console app.
+    # DEVELOPMENT:   DISABLE  : With false value, if the warnings bother you during dev or
+    # making a console app.
     avoid_print: false
 
     # DO document all public members.
@@ -67,7 +71,8 @@ linter:
     # public packages, I keep the rule here so I can enable by commenting out this rule here.
     #
     # PACKAGE:       ENABLE   : By commenting it out.
-    # APPLICATION:   DISABLE  : With false value. (My default, assume we are making an app most of the time.)
+    # APPLICATION:   DISABLE  : With false value. (My default, assume we are making an app most
+    # of the time.)
     public_member_api_docs: false
 
     # DO sort pub dependencies in pubspec.yaml.

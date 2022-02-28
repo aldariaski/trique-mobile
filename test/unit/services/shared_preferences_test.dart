@@ -57,6 +57,8 @@ void main() {
       AppLogger.w('data');
       AppLogger.e('data');
       AppLogger.wtf('data');
+      AppLogger.i('data');
+      AppLogger.d('data');
     });
   });
 }
