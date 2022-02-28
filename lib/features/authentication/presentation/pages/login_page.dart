@@ -116,6 +116,5 @@ Password contains 8 alfanumeric characters with one capital (A-Z) and one specia
     );
     nav.pop<void>();
     unawaited(nav.pushReplacement(const LoginPage()));
-    nav.popUntil('mockRouteName');
   }
 }

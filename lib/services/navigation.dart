@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 abstract class Navigation {
   Future<T?> navigateTo<T>(Widget newPage, [String routeName]);
   void pop<T>([T result]);
-  void popUntil(String routeName);
   void updateHistory(String routeName);
   bool canPop();
 }
@@ -47,11 +46,6 @@ class NavigationService implements Navigation {
   @override
   Future<T?> navigateTo<T>(Widget newPage, [String? routeName]) {
     return push<T>(newPage, routeName);
-  }
-
-  @override
-  void popUntil(String routeName) {
-    navigatorKey.currentState?.popUntil(ModalRoute.withName(routeName));
   }
 
   @override
