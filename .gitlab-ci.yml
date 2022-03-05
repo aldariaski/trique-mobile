@@ -1,13 +1,9 @@
 stages:
   - analyze
   - test
-
-analyze-package:
-  stage: analyze
-  image:
-    name: cirrusci/flutter:2.8.1
-  script:
-    - flutter pub get
+  - sonarqube
+  - build
+  - deploy
 
 analyze:
   stage: analyze
@@ -18,33 +14,82 @@ analyze:
     - flutter pub get
     - flutter analyze
 
-SonarScanner Analysis:
-  image:
-    name: sonarsource/sonar-scanner-cli:4.7
-    entrypoint: [""]
-  stage: test
-  script:
-    # Obtain the host and token from GitLab CI environment variables
-    - sonar-scanner
-      -Dsonar.projectKey=$SONARQUBE_PROJECT_KEY
-      -Dsonar.host.url=$SONARQUBE_HOST
-      -Dsonar.login=$SONARQUBE_TOKEN
-  only:
-    - merge_requests
-    - main
-
-test:
+coverage:
   stage: test
   image:
     name: cirrusci/flutter:2.8.1
   artifacts:
+    name: coverage
     paths:
-      - coverage
-  needs:
-    - analyze-package
-    - analyze
+      - $CI_PROJECT_DIR/coverage
+  coverage: '/lines......: \d+\.\d+\%/'
   script:
-    - flutter clean
     - flutter test --coverage
     - lcov -r coverage/lcov.info '*/__test*__/*' -o coverage/lcov_cleaned.info
     - genhtml coverage/lcov_cleaned.info --output=coverage
+
+
+SonarScanner Analysis:
+  image: ichlaffterlalu/sonar-scanner-flutter-cli:latest
+  stage: sonarqube
+  dependencies:
+    - coverage
+  before_script:
+    - ls -a
+  script:
+    - sonar-scanner
+      -Dsonar.projectKey=$SONARQUBE_PROJECT_KEY
+      -Dsonar.host.url=$SONARQUBE_HOST
+      -Dsonar.login=$SONARQUBE_TOKEN
+      -Dsonar.branch.name=$CI_COMMIT_REF_NAME
+      -Dsonar.sources=lib
+      -Dsonar.tests=test
+      -Dsonar.dart.analysis.useExistingOptions=true
+
+build:apk:
+  stage: build
+  image:
+    name: cirrusci/flutter:2.8.1
+  artifacts:
+    name: apk
+    paths:
+      - $CI_PROJECT_DIR/build/app/outputs/apk/release/app-release.apk
+  script:
+    - flutter pub get
+    - flutter build apk -t lib/main_production.dart --release --no-shrink --flavor production
+  only:
+    - main
+
+build:appbundle:
+  stage: build
+  image:
+    name: cirrusci/flutter:2.8.1
+  artifacts:
+    name: appbundle
+    paths:
+      - $CI_PROJECT_DIR/build/app/outputs/bundle/release
+  script:
+    - flutter pub get
+    - flutter build appbundle -t lib/main_production.dart --release --no-shrink --flavor production
+  only:
+    - unspecified
+
+
+deploy:play:
+  stage: deploy
+  image:
+    name: ruby:2.6.5
+  variables:
+    LC_ALL: "en_US.UTF-8"
+    LANG: "en_US.UTF-8"
+  dependencies:
+    - build:appbundle
+  artifacts:
+    name: appbundle
+    paths:
+      - $CI_PROJECT_DIR/build/app/outputs/bundle/release
+  script:
+    - flutter pub get
+  only:
+    - unspecified
+

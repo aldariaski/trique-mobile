@@ -2,16 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:trique/core/theme/base_colors.dart';
 
 class TextInputDecorator {
-  TextInputDecorator() {
-    _inputDecoration = const InputDecoration();
-  }
-
-  late InputDecoration _inputDecoration;
-
-  InputDecoration defaultDecoration() {
-    return _inputDecoration.copyWith();
-  }
-
   static InputDecoration outlined() {
     return InputDecoration(
       filled: true,
