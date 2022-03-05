@@ -32,7 +32,5 @@ void main() {
     expect(findBaseAppBar, findsOneWidget);
     expect(findInputField, findsWidgets);
     expect(findSignInButton, findsOneWidget);
-
-    await tester.tap(findSignInButton);
   });
 }

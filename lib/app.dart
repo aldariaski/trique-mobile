@@ -43,7 +43,7 @@ class App extends StatelessWidget {
                   theme: theme,
                   initialRoute: '/home',
                   routes: {
-                    '/home': (context) => const LoginPage(),
+                    '/home': (context) => const AuthenticationPage(),
                   },
                 );
               },
